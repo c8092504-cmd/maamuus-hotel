@@ -1,1 +1,2 @@
-The homepage slideshow and About page use Unsplash-hosted stock hotel photos, not photos of the Maamuus property. No local image files are required in this folder.
+The homepage slideshow and About page use the provided Maamuus Hotel photos:
+maamuus-exterior.png, maamuus-garden.png, maamuus-aerial.png and maamuus-gym.png.

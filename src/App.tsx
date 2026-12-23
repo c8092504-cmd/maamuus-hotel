@@ -88,12 +88,10 @@ type LightboxImage = string | GalleryImage;
 type LightboxState = { open: boolean; images: LightboxImage[]; index: number };
 
 const HOTEL_IMAGES = [
-  { src: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style exterior and grounds' },
-  { src: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style guest room' },
-  { src: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style suite interior' },
-  { src: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style guest room with seating' },
-  { src: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style bedroom' },
-  { src: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style interior' },
+  { src: '/hotel-slides/maamuus-exterior.png', alt: 'Maamuus Hotel exterior' },
+  { src: '/hotel-slides/maamuus-garden.png', alt: 'Garden walkway at Maamuus Hotel' },
+  { src: '/hotel-slides/maamuus-aerial.png', alt: 'Aerial view of Maamuus Hotel and grounds' },
+  { src: '/hotel-slides/maamuus-gym.png', alt: 'Fitness center at Maamuus Hotel' },
 ];
 
 // ==================== GLOBAL BRAND FONTS & ANIMATIONS ====================
@@ -1938,7 +1936,7 @@ export default function App() {
       <section className="max-w-5xl mx-auto px-4 sm:px-6 py-16 space-y-10">
         <img
           src={HOTEL_IMAGES[0].src}
-          alt="Hotel exterior reference photo"
+          alt="Maamuus Hotel exterior in Hargeisa"
           className="w-full h-80 sm:h-96 object-cover rounded-3xl shadow-xl"
         />
         <div className="grid md:grid-cols-2 gap-8 items-start">

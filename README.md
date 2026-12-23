@@ -24,7 +24,7 @@ npm run preview
 
 ## Images
 
-The homepage slideshow and About page use Unsplash-hosted stock hotel photos; they are not photos of the Maamuus property. Room, food and gallery images also use Unsplash URLs already present in the source.
+The homepage slideshow and About page use the provided Maamuus Hotel photos stored in `public/hotel-slides/`. Room, food and gallery images use Unsplash URLs already present in the source.
 
 ## Scope note
 
