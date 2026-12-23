@@ -24,8 +24,7 @@ npm run preview
 
 ## Images
 
-The source references six local hero images under `public/hotel-slides/`:
-`hotel-view-1.png` through `hotel-view-6.png`. Add those image files to that folder to show the complete hero slideshow. Other room, food and gallery images are loaded from Unsplash URLs already present in the source.
+The homepage slideshow and About page use Unsplash-hosted stock hotel photos; they are not photos of the Maamuus property. Room, food and gallery images also use Unsplash URLs already present in the source.
 
 ## Scope note
 

@@ -88,12 +88,12 @@ type LightboxImage = string | GalleryImage;
 type LightboxState = { open: boolean; images: LightboxImage[]; index: number };
 
 const HOTEL_IMAGES = [
-  { src: '/hotel-slides/hotel-view-1.png', alt: 'Hotel grounds and surrounding neighborhood' },
-  { src: '/hotel-slides/hotel-view-2.png', alt: 'Hotel entrance and courtyard' },
-  { src: '/hotel-slides/hotel-view-3.png', alt: 'Aerial view of the hotel at sunset' },
-  { src: '/hotel-slides/hotel-view-4.png', alt: 'Hotel lounge interior' },
-  { src: '/hotel-slides/hotel-view-5.png', alt: 'Hotel garden pavilion' },
-  { src: '/hotel-slides/hotel-view-6.png', alt: 'Hotel exterior in daylight' },
+  { src: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style exterior and grounds' },
+  { src: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style guest room' },
+  { src: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style suite interior' },
+  { src: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style guest room with seating' },
+  { src: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style bedroom' },
+  { src: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=80', alt: 'Hotel-style interior' },
 ];
 
 // ==================== GLOBAL BRAND FONTS & ANIMATIONS ====================
@@ -1937,8 +1937,8 @@ export default function App() {
       </section>
       <section className="max-w-5xl mx-auto px-4 sm:px-6 py-16 space-y-10">
         <img
-          src="/hotel-slides/hotel-view-2.png"
-          alt="Maamuus Hotel exterior in Hargeisa"
+          src={HOTEL_IMAGES[0].src}
+          alt="Hotel exterior reference photo"
           className="w-full h-80 sm:h-96 object-cover rounded-3xl shadow-xl"
         />
         <div className="grid md:grid-cols-2 gap-8 items-start">
